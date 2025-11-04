@@ -1,0 +1,2 @@
+timestamp,seq,transport_number,duration_ms,duration_s,avg_s,status,note
+2025-11-04T10:04:34,1,0009059380,12668,12.668,12.668,success,"finish_texts: Sincronizado,Sincronización,completada,exitosa,éxito"

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang='es'>
+<head>
+  <meta charset='utf-8'>
+  <title>TMS Sync Report</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Arial, sans-serif; margin: 24px; }
+    .meta { color: #444; margin-bottom: 16px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 12px; margin-bottom: 18px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 12px; background: #fafafa; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #eee; padding: 6px 8px; }
+    th { background: #f3f3f3; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>TMS Sync Report</h1>
+  <div class='meta'>Ejecutado: 2025-11-04T10:04:34 — Duración total: 26.6s</div>
+  <div class='cards'>
+    <div class='card'><div>Transportes probados</div><div style='font-size:24px'>1</div></div>
+    <div class='card'><div>Éxitos</div><div style='font-size:24px;color:#0a0'>1</div></div>
+    <div class='card'><div>Promedio (éxitos)</div><div style='font-size:24px'>12.668s</div></div>
+    <div class='card'><div>Más lento</div><div style='font-size:24px'>0009059380 (12.668s)</div></div>
+    <div class='card'><div>Más rápido</div><div style='font-size:24px'>0009059380 (12.668s)</div></div>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Transporte</th><th>Inicio</th><th>Fin</th><th>ms</th><th>s</th><th>Status</th><th>Nota</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>0009059380</td><td>2025-11-04T10:04:46</td><td>2025-11-04T10:04:58</td><td style='text-align:right'>12668</td><td style='text-align:right'>12.668</td><td>success</td><td>finish_texts: Sincronizado,Sincronización,completada,exitosa,éxito</td></tr>
+    </tbody>
+  </table>
+</body>
+</html>

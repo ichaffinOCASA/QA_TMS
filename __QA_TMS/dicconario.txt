@@ -1,0 +1,18 @@
+# Plantilla de diccionario (segura)
+# ---------------------------------
+# Este archivo está pensado para pruebas de QA/seguridad
+# únicamente cuando tengas autorización explícita. No incluye
+# credenciales reales ni por defecto para evitar mal uso.
+#
+# Formato: cada línea es un par "usuario contraseña" separado por espacio.
+# Ejemplo (comentado):
+# admin admin
+#
+# Sustituye los placeholders de abajo por los valores que TÚ
+# proporciones y para los que tengas permiso de uso.
+
+usuario1 contraseña1
+usuario2 contraseña2
+testuser testpass
+demo demoPass123!
+admin_placeholder admin_placeholder

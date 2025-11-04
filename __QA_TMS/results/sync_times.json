@@ -1,0 +1,18 @@
+{
+  "run": {
+    "timestamp": "2025-11-04T10:04:34",
+    "portal_boot_ms": 2110,
+    "login_ms": 5978,
+    "transports_nav_ms": 682
+  },
+  "syncs": [
+    {
+      "transport_number": "0009059380",
+      "start_iso": "2025-11-04T10:04:46",
+      "end_iso": "2025-11-04T10:04:58",
+      "duration_ms": 12668,
+      "status": "success",
+      "note": "finish_texts: Sincronizado,Sincronización,completada,exitosa,éxito"
+    }
+  ]
+}

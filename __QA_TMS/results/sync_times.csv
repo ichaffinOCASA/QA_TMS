@@ -1,0 +1,7 @@
+timestamp,2025-11-04T10:04:34
+portal_boot_ms,2110
+login_ms,5978
+transports_nav_ms,682
+
+transport_number,start_iso,end_iso,duration_ms,duration_s,status,note
+0009059380,2025-11-04T10:04:46,2025-11-04T10:04:58,12668,12.668,success,"finish_texts: Sincronizado,Sincronización,completada,exitosa,éxito"
